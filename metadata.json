@@ -1,0 +1,6 @@
+{
+  "name": "SIDAMIU",
+  "description": "Sistem Informasi Depot Air Minum Isi Ulang berbasis digital untuk monitoring Inspeksi Kesehatan Lingkungan secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
